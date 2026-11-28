@@ -92,6 +92,8 @@ educonnect-platform/
    حتى لو وصل طلبان في نفس اللحظة، قاعدة البيانات ترفض الثاني.
 
 ## النشر (Production)
+**رابط تجريبي مباشر:** https://educonnect-platform-jet.vercel.app
+
 تم تجهيز ملفات النشر مسبقاً:
 - `vercel.json` + `api/[...path].js` → الواجهة static والـ API كـ serverless function على Vercel. تم التحقق بـ `vercel build` محلياً.
 - `railway.json` → بديل لنشر الـ API كخدمة دائمة مع PostgreSQL.
