@@ -91,6 +91,15 @@ educonnect-platform/
    ```
    حتى لو وصل طلبان في نفس اللحظة، قاعدة البيانات ترفض الثاني.
 
+## النشر (Production)
+تم تجهيز ملفات النشر مسبقاً:
+- `vercel.json` + `api/[...path].js` → الواجهة static والـ API كـ serverless function على Vercel. تم التحقق بـ `vercel build` محلياً.
+- `railway.json` → بديل لنشر الـ API كخدمة دائمة مع PostgreSQL.
+- `.github/workflows/ci.yml` → اختبارات + بناء عند كل push.
+- `.env.production.example` → المتغيرات المطلوبة.
+
+**شرط أساسي:** في الإنتاج لازم `DATABASE_URL` يشير لـ PostgreSQL حقيقي (PGlite غير مخصص للتخزين الدائم في serverless)، و `JWT_SECRET` متغير إلزامي كمان.
+
 ## الملاحظات
 - كلمات المرور مخزّنة كـ bcrypt hash، والجلسات عبر JWT (7 أيام).
 - المدخلات مُتحقّق منها بـ Zod على السيرفر، والأخطاء موحّدة.
