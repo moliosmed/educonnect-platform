@@ -1,5 +1,7 @@
 # EduConnect — منصة الدروس الخصوصية عن بعد
 
+**الكود المصدري:** https://github.com/moliosmed/educonnect-platform
+
 مشروع ويب كامل (Full-stack) مبني من الـ PDF: **Software Project Proposal & Roadmap — EduConnect**.
 المنصة تربط المدرّسين والطلبة لحجز جلسات دروس واستشارات عن بعد (بدون أي حضور مادي)، مع منع الحجز المزدوج وصلاحيات حسب الدور.
 
