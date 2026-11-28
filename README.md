@@ -100,7 +100,7 @@ educonnect-platform/
 - `.github/workflows/ci.yml` → اختبارات + بناء عند كل push.
 - `.env.production.example` → المتغيرات المطلوبة.
 
-**شرط أساسي:** في الإنتاج لازم `DATABASE_URL` يشير لـ PostgreSQL حقيقي (PGlite غير مخصص للتخزين الدائم في serverless)، و `JWT_SECRET` متغير إلزامي كمان.
+**النشر الحالي:** المشروع منشور على Vercel ويتصل بقاعدة **Neon PostgreSQL دائمة** عبر `DATABASE_URL` (تم التحقق من بقاء البيانات بعد إعادة التسجيل). `AUTO_SEED=false` في الإنتاج، وتم إدخال البيانات التجريبية مرة واحدة يدوياً.
 
 ## الملاحظات
 - كلمات المرور مخزّنة كـ bcrypt hash، والجلسات عبر JWT (7 أيام).
